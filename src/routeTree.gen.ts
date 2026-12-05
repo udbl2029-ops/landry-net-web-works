@@ -10,33 +10,555 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AProposRouteImport } from './routes/a-propos'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as BlogRouteImport } from './routes/blog'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as ProjetsRouteImport } from './routes/projets'
+import { Route as ServicesRouteImport } from './routes/services'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as AdminIndexRouteImport } from './routes/admin.index'
+import { Route as AdminCertificationsRouteImport } from './routes/admin.certifications'
+import { Route as AdminCompteRouteImport } from './routes/admin.compte'
+import { Route as AdminImmersionRouteImport } from './routes/admin.immersion'
+import { Route as AdminJournalRouteImport } from './routes/admin.journal'
+import { Route as AdminMediasRouteImport } from './routes/admin.medias'
+import { Route as AdminMessagesRouteImport } from './routes/admin.messages'
+import { Route as AdminOrganisationsRouteImport } from './routes/admin.organisations'
+import { Route as AdminParametresRouteImport } from './routes/admin.parametres'
+import { Route as AdminParcoursRouteImport } from './routes/admin.parcours'
+import { Route as AdminLoginRouteImport } from './routes/admin_.login'
+import { Route as ApiCloudinarySignRouteImport } from './routes/api/cloudinary-sign'
+import { Route as ApiContactRouteImport } from './routes/api/contact'
+import { Route as ApiReplyRouteImport } from './routes/api/reply'
+import { Route as BlogIndexRouteImport } from './routes/blog.index'
+import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as ProjetsIndexRouteImport } from './routes/projets.index'
+import { Route as ProjetsSlugRouteImport } from './routes/projets.$slug'
+import { Route as AdminBlogIndexRouteImport } from './routes/admin.blog.index'
+import { Route as AdminBlogIdRouteImport } from './routes/admin.blog.$id'
+import { Route as AdminBlogNouveauRouteImport } from './routes/admin.blog.nouveau'
+import { Route as AdminIaIndexRouteImport } from './routes/admin.ia.index'
+import { Route as AdminIaAssistantRouteImport } from './routes/admin.ia.assistant'
+import { Route as AdminIaSkillsRouteImport } from './routes/admin.ia.skills'
+import { Route as AdminProjetsIndexRouteImport } from './routes/admin.projets.index'
+import { Route as AdminProjetsIdRouteImport } from './routes/admin.projets.$id'
+import { Route as AdminProjetsNouveauRouteImport } from './routes/admin.projets.nouveau'
+import { Route as ApiAdminAiRouteImport } from './routes/api/admin/ai'
+import { Route as ApiAdminAssistantRouteImport } from './routes/api/admin/assistant'
+import { Route as ApiAdminAuditRouteImport } from './routes/api/admin/audit'
+import { Route as ApiAdminSecretsRouteImport } from './routes/api/admin/secrets'
+import { Route as ApiAdminSkillsRouteImport } from './routes/api/admin/skills'
+import { Route as ApiAdminTelegramRouteImport } from './routes/api/admin/telegram'
+import { Route as ApiPublicContactRouteImport } from './routes/api/public.contact'
+import { Route as ApiPublicProjectImagesSplatRouteImport } from './routes/api/public/project-images.$'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AProposRoute = AProposRouteImport.update({
+  id: '/a-propos',
+  path: '/a-propos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogRoute = BlogRouteImport.update({
+  id: '/blog',
+  path: '/blog',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjetsRoute = ProjetsRouteImport.update({
+  id: '/projets',
+  path: '/projets',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesRoute = ServicesRouteImport.update({
+  id: '/services',
+  path: '/services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminIndexRoute = AdminIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminCertificationsRoute = AdminCertificationsRouteImport.update({
+  id: '/certifications',
+  path: '/certifications',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminCompteRoute = AdminCompteRouteImport.update({
+  id: '/compte',
+  path: '/compte',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminImmersionRoute = AdminImmersionRouteImport.update({
+  id: '/immersion',
+  path: '/immersion',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminJournalRoute = AdminJournalRouteImport.update({
+  id: '/journal',
+  path: '/journal',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminMediasRoute = AdminMediasRouteImport.update({
+  id: '/medias',
+  path: '/medias',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminMessagesRoute = AdminMessagesRouteImport.update({
+  id: '/messages',
+  path: '/messages',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminOrganisationsRoute = AdminOrganisationsRouteImport.update({
+  id: '/organisations',
+  path: '/organisations',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminParametresRoute = AdminParametresRouteImport.update({
+  id: '/parametres',
+  path: '/parametres',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminParcoursRoute = AdminParcoursRouteImport.update({
+  id: '/parcours',
+  path: '/parcours',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminLoginRoute = AdminLoginRouteImport.update({
+  id: '/admin_/login',
+  path: '/admin/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiCloudinarySignRoute = ApiCloudinarySignRouteImport.update({
+  id: '/api/cloudinary-sign',
+  path: '/api/cloudinary-sign',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiContactRoute = ApiContactRouteImport.update({
+  id: '/api/contact',
+  path: '/api/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiReplyRoute = ApiReplyRouteImport.update({
+  id: '/api/reply',
+  path: '/api/reply',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => BlogRoute,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => BlogRoute,
+} as any)
+const ProjetsIndexRoute = ProjetsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => ProjetsRoute,
+} as any)
+const ProjetsSlugRoute = ProjetsSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => ProjetsRoute,
+} as any)
+const AdminBlogIndexRoute = AdminBlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminBlogIdRoute = AdminBlogIdRouteImport.update({
+  id: '/blog/$id',
+  path: '/blog/$id',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminBlogNouveauRoute = AdminBlogNouveauRouteImport.update({
+  id: '/blog/nouveau',
+  path: '/blog/nouveau',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminIaIndexRoute = AdminIaIndexRouteImport.update({
+  id: '/ia/',
+  path: '/ia/',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminIaAssistantRoute = AdminIaAssistantRouteImport.update({
+  id: '/ia/assistant',
+  path: '/ia/assistant',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminIaSkillsRoute = AdminIaSkillsRouteImport.update({
+  id: '/ia/skills',
+  path: '/ia/skills',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminProjetsIndexRoute = AdminProjetsIndexRouteImport.update({
+  id: '/projets/',
+  path: '/projets/',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminProjetsIdRoute = AdminProjetsIdRouteImport.update({
+  id: '/projets/$id',
+  path: '/projets/$id',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminProjetsNouveauRoute = AdminProjetsNouveauRouteImport.update({
+  id: '/projets/nouveau',
+  path: '/projets/nouveau',
+  getParentRoute: () => AdminRoute,
+} as any)
+const ApiAdminAiRoute = ApiAdminAiRouteImport.update({
+  id: '/api/admin/ai',
+  path: '/api/admin/ai',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAdminAssistantRoute = ApiAdminAssistantRouteImport.update({
+  id: '/api/admin/assistant',
+  path: '/api/admin/assistant',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAdminAuditRoute = ApiAdminAuditRouteImport.update({
+  id: '/api/admin/audit',
+  path: '/api/admin/audit',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAdminSecretsRoute = ApiAdminSecretsRouteImport.update({
+  id: '/api/admin/secrets',
+  path: '/api/admin/secrets',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAdminSkillsRoute = ApiAdminSkillsRouteImport.update({
+  id: '/api/admin/skills',
+  path: '/api/admin/skills',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAdminTelegramRoute = ApiAdminTelegramRouteImport.update({
+  id: '/api/admin/telegram',
+  path: '/api/admin/telegram',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicContactRoute = ApiPublicContactRouteImport.update({
+  id: '/api/public/contact',
+  path: '/api/public/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicProjectImagesSplatRoute =
+  ApiPublicProjectImagesSplatRouteImport.update({
+    id: '/api/public/project-images/$',
+    path: '/api/public/project-images/$',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/admin': typeof AdminRouteWithChildren
+  '/blog': typeof BlogRouteWithChildren
+  '/contact': typeof ContactRoute
+  '/projets': typeof ProjetsRouteWithChildren
+  '/services': typeof ServicesRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/admin/certifications': typeof AdminCertificationsRoute
+  '/admin/compte': typeof AdminCompteRoute
+  '/admin/immersion': typeof AdminImmersionRoute
+  '/admin/journal': typeof AdminJournalRoute
+  '/admin/medias': typeof AdminMediasRoute
+  '/admin/messages': typeof AdminMessagesRoute
+  '/admin/organisations': typeof AdminOrganisationsRoute
+  '/admin/parametres': typeof AdminParametresRoute
+  '/admin/parcours': typeof AdminParcoursRoute
+  '/admin/login': typeof AdminLoginRoute
+  '/api/cloudinary-sign': typeof ApiCloudinarySignRoute
+  '/api/contact': typeof ApiContactRoute
+  '/api/reply': typeof ApiReplyRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/projets/$slug': typeof ProjetsSlugRoute
+  '/admin/': typeof AdminIndexRoute
+  '/blog/': typeof BlogIndexRoute
+  '/projets/': typeof ProjetsIndexRoute
+  '/admin/blog/$id': typeof AdminBlogIdRoute
+  '/admin/blog/nouveau': typeof AdminBlogNouveauRoute
+  '/admin/ia/assistant': typeof AdminIaAssistantRoute
+  '/admin/ia/skills': typeof AdminIaSkillsRoute
+  '/admin/projets/$id': typeof AdminProjetsIdRoute
+  '/admin/projets/nouveau': typeof AdminProjetsNouveauRoute
+  '/api/admin/ai': typeof ApiAdminAiRoute
+  '/api/admin/assistant': typeof ApiAdminAssistantRoute
+  '/api/admin/audit': typeof ApiAdminAuditRoute
+  '/api/admin/secrets': typeof ApiAdminSecretsRoute
+  '/api/admin/skills': typeof ApiAdminSkillsRoute
+  '/api/admin/telegram': typeof ApiAdminTelegramRoute
+  '/api/public/contact': typeof ApiPublicContactRoute
+  '/admin/blog/': typeof AdminBlogIndexRoute
+  '/admin/ia/': typeof AdminIaIndexRoute
+  '/admin/projets/': typeof AdminProjetsIndexRoute
+  '/api/public/project-images/$': typeof ApiPublicProjectImagesSplatRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/contact': typeof ContactRoute
+  '/services': typeof ServicesRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/admin/certifications': typeof AdminCertificationsRoute
+  '/admin/compte': typeof AdminCompteRoute
+  '/admin/immersion': typeof AdminImmersionRoute
+  '/admin/journal': typeof AdminJournalRoute
+  '/admin/medias': typeof AdminMediasRoute
+  '/admin/messages': typeof AdminMessagesRoute
+  '/admin/organisations': typeof AdminOrganisationsRoute
+  '/admin/parametres': typeof AdminParametresRoute
+  '/admin/parcours': typeof AdminParcoursRoute
+  '/admin/login': typeof AdminLoginRoute
+  '/api/cloudinary-sign': typeof ApiCloudinarySignRoute
+  '/api/contact': typeof ApiContactRoute
+  '/api/reply': typeof ApiReplyRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/projets/$slug': typeof ProjetsSlugRoute
+  '/admin': typeof AdminIndexRoute
+  '/blog': typeof BlogIndexRoute
+  '/projets': typeof ProjetsIndexRoute
+  '/admin/blog/$id': typeof AdminBlogIdRoute
+  '/admin/blog/nouveau': typeof AdminBlogNouveauRoute
+  '/admin/ia/assistant': typeof AdminIaAssistantRoute
+  '/admin/ia/skills': typeof AdminIaSkillsRoute
+  '/admin/projets/$id': typeof AdminProjetsIdRoute
+  '/admin/projets/nouveau': typeof AdminProjetsNouveauRoute
+  '/api/admin/ai': typeof ApiAdminAiRoute
+  '/api/admin/assistant': typeof ApiAdminAssistantRoute
+  '/api/admin/audit': typeof ApiAdminAuditRoute
+  '/api/admin/secrets': typeof ApiAdminSecretsRoute
+  '/api/admin/skills': typeof ApiAdminSkillsRoute
+  '/api/admin/telegram': typeof ApiAdminTelegramRoute
+  '/api/public/contact': typeof ApiPublicContactRoute
+  '/admin/blog': typeof AdminBlogIndexRoute
+  '/admin/ia': typeof AdminIaIndexRoute
+  '/admin/projets': typeof AdminProjetsIndexRoute
+  '/api/public/project-images/$': typeof ApiPublicProjectImagesSplatRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/admin': typeof AdminRouteWithChildren
+  '/blog': typeof BlogRouteWithChildren
+  '/contact': typeof ContactRoute
+  '/projets': typeof ProjetsRouteWithChildren
+  '/services': typeof ServicesRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/admin/certifications': typeof AdminCertificationsRoute
+  '/admin/compte': typeof AdminCompteRoute
+  '/admin/immersion': typeof AdminImmersionRoute
+  '/admin/journal': typeof AdminJournalRoute
+  '/admin/medias': typeof AdminMediasRoute
+  '/admin/messages': typeof AdminMessagesRoute
+  '/admin/organisations': typeof AdminOrganisationsRoute
+  '/admin/parametres': typeof AdminParametresRoute
+  '/admin/parcours': typeof AdminParcoursRoute
+  '/admin_/login': typeof AdminLoginRoute
+  '/api/cloudinary-sign': typeof ApiCloudinarySignRoute
+  '/api/contact': typeof ApiContactRoute
+  '/api/reply': typeof ApiReplyRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/projets/$slug': typeof ProjetsSlugRoute
+  '/admin/': typeof AdminIndexRoute
+  '/blog/': typeof BlogIndexRoute
+  '/projets/': typeof ProjetsIndexRoute
+  '/admin/blog/$id': typeof AdminBlogIdRoute
+  '/admin/blog/nouveau': typeof AdminBlogNouveauRoute
+  '/admin/ia/assistant': typeof AdminIaAssistantRoute
+  '/admin/ia/skills': typeof AdminIaSkillsRoute
+  '/admin/projets/$id': typeof AdminProjetsIdRoute
+  '/admin/projets/nouveau': typeof AdminProjetsNouveauRoute
+  '/api/admin/ai': typeof ApiAdminAiRoute
+  '/api/admin/assistant': typeof ApiAdminAssistantRoute
+  '/api/admin/audit': typeof ApiAdminAuditRoute
+  '/api/admin/secrets': typeof ApiAdminSecretsRoute
+  '/api/admin/skills': typeof ApiAdminSkillsRoute
+  '/api/admin/telegram': typeof ApiAdminTelegramRoute
+  '/api/public/contact': typeof ApiPublicContactRoute
+  '/admin/blog/': typeof AdminBlogIndexRoute
+  '/admin/ia/': typeof AdminIaIndexRoute
+  '/admin/projets/': typeof AdminProjetsIndexRoute
+  '/api/public/project-images/$': typeof ApiPublicProjectImagesSplatRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/a-propos'
+    | '/admin'
+    | '/blog'
+    | '/contact'
+    | '/projets'
+    | '/services'
+    | '/sitemap.xml'
+    | '/admin/certifications'
+    | '/admin/compte'
+    | '/admin/immersion'
+    | '/admin/journal'
+    | '/admin/medias'
+    | '/admin/messages'
+    | '/admin/organisations'
+    | '/admin/parametres'
+    | '/admin/parcours'
+    | '/admin/login'
+    | '/api/cloudinary-sign'
+    | '/api/contact'
+    | '/api/reply'
+    | '/blog/$slug'
+    | '/projets/$slug'
+    | '/admin/'
+    | '/blog/'
+    | '/projets/'
+    | '/admin/blog/$id'
+    | '/admin/blog/nouveau'
+    | '/admin/ia/assistant'
+    | '/admin/ia/skills'
+    | '/admin/projets/$id'
+    | '/admin/projets/nouveau'
+    | '/api/admin/ai'
+    | '/api/admin/assistant'
+    | '/api/admin/audit'
+    | '/api/admin/secrets'
+    | '/api/admin/skills'
+    | '/api/admin/telegram'
+    | '/api/public/contact'
+    | '/admin/blog/'
+    | '/admin/ia/'
+    | '/admin/projets/'
+    | '/api/public/project-images/$'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/a-propos'
+    | '/contact'
+    | '/services'
+    | '/sitemap.xml'
+    | '/admin/certifications'
+    | '/admin/compte'
+    | '/admin/immersion'
+    | '/admin/journal'
+    | '/admin/medias'
+    | '/admin/messages'
+    | '/admin/organisations'
+    | '/admin/parametres'
+    | '/admin/parcours'
+    | '/admin/login'
+    | '/api/cloudinary-sign'
+    | '/api/contact'
+    | '/api/reply'
+    | '/blog/$slug'
+    | '/projets/$slug'
+    | '/admin'
+    | '/blog'
+    | '/projets'
+    | '/admin/blog/$id'
+    | '/admin/blog/nouveau'
+    | '/admin/ia/assistant'
+    | '/admin/ia/skills'
+    | '/admin/projets/$id'
+    | '/admin/projets/nouveau'
+    | '/api/admin/ai'
+    | '/api/admin/assistant'
+    | '/api/admin/audit'
+    | '/api/admin/secrets'
+    | '/api/admin/skills'
+    | '/api/admin/telegram'
+    | '/api/public/contact'
+    | '/admin/blog'
+    | '/admin/ia'
+    | '/admin/projets'
+    | '/api/public/project-images/$'
+  id:
+    | '__root__'
+    | '/'
+    | '/a-propos'
+    | '/admin'
+    | '/blog'
+    | '/contact'
+    | '/projets'
+    | '/services'
+    | '/sitemap.xml'
+    | '/admin/certifications'
+    | '/admin/compte'
+    | '/admin/immersion'
+    | '/admin/journal'
+    | '/admin/medias'
+    | '/admin/messages'
+    | '/admin/organisations'
+    | '/admin/parametres'
+    | '/admin/parcours'
+    | '/admin_/login'
+    | '/api/cloudinary-sign'
+    | '/api/contact'
+    | '/api/reply'
+    | '/blog/$slug'
+    | '/projets/$slug'
+    | '/admin/'
+    | '/blog/'
+    | '/projets/'
+    | '/admin/blog/$id'
+    | '/admin/blog/nouveau'
+    | '/admin/ia/assistant'
+    | '/admin/ia/skills'
+    | '/admin/projets/$id'
+    | '/admin/projets/nouveau'
+    | '/api/admin/ai'
+    | '/api/admin/assistant'
+    | '/api/admin/audit'
+    | '/api/admin/secrets'
+    | '/api/admin/skills'
+    | '/api/admin/telegram'
+    | '/api/public/contact'
+    | '/admin/blog/'
+    | '/admin/ia/'
+    | '/admin/projets/'
+    | '/api/public/project-images/$'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AProposRoute: typeof AProposRoute
+  AdminRoute: typeof AdminRouteWithChildren
+  BlogRoute: typeof BlogRouteWithChildren
+  ContactRoute: typeof ContactRoute
+  ProjetsRoute: typeof ProjetsRouteWithChildren
+  ServicesRoute: typeof ServicesRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  AdminLoginRoute: typeof AdminLoginRoute
+  ApiCloudinarySignRoute: typeof ApiCloudinarySignRoute
+  ApiContactRoute: typeof ApiContactRoute
+  ApiReplyRoute: typeof ApiReplyRoute
+  ApiAdminAiRoute: typeof ApiAdminAiRoute
+  ApiAdminAssistantRoute: typeof ApiAdminAssistantRoute
+  ApiAdminAuditRoute: typeof ApiAdminAuditRoute
+  ApiAdminSecretsRoute: typeof ApiAdminSecretsRoute
+  ApiAdminSkillsRoute: typeof ApiAdminSkillsRoute
+  ApiAdminTelegramRoute: typeof ApiAdminTelegramRoute
+  ApiPublicContactRoute: typeof ApiPublicContactRoute
+  ApiPublicProjectImagesSplatRoute: typeof ApiPublicProjectImagesSplatRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +570,395 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/a-propos': {
+      id: '/a-propos'
+      path: '/a-propos'
+      fullPath: '/a-propos'
+      preLoaderRoute: typeof AProposRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog': {
+      id: '/blog'
+      path: '/blog'
+      fullPath: '/blog'
+      preLoaderRoute: typeof BlogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projets': {
+      id: '/projets'
+      path: '/projets'
+      fullPath: '/projets'
+      preLoaderRoute: typeof ProjetsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services': {
+      id: '/services'
+      path: '/services'
+      fullPath: '/services'
+      preLoaderRoute: typeof ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/': {
+      id: '/admin/'
+      path: '/'
+      fullPath: '/admin/'
+      preLoaderRoute: typeof AdminIndexRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/certifications': {
+      id: '/admin/certifications'
+      path: '/certifications'
+      fullPath: '/admin/certifications'
+      preLoaderRoute: typeof AdminCertificationsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/compte': {
+      id: '/admin/compte'
+      path: '/compte'
+      fullPath: '/admin/compte'
+      preLoaderRoute: typeof AdminCompteRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/immersion': {
+      id: '/admin/immersion'
+      path: '/immersion'
+      fullPath: '/admin/immersion'
+      preLoaderRoute: typeof AdminImmersionRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/journal': {
+      id: '/admin/journal'
+      path: '/journal'
+      fullPath: '/admin/journal'
+      preLoaderRoute: typeof AdminJournalRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/medias': {
+      id: '/admin/medias'
+      path: '/medias'
+      fullPath: '/admin/medias'
+      preLoaderRoute: typeof AdminMediasRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/messages': {
+      id: '/admin/messages'
+      path: '/messages'
+      fullPath: '/admin/messages'
+      preLoaderRoute: typeof AdminMessagesRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/organisations': {
+      id: '/admin/organisations'
+      path: '/organisations'
+      fullPath: '/admin/organisations'
+      preLoaderRoute: typeof AdminOrganisationsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/parametres': {
+      id: '/admin/parametres'
+      path: '/parametres'
+      fullPath: '/admin/parametres'
+      preLoaderRoute: typeof AdminParametresRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/parcours': {
+      id: '/admin/parcours'
+      path: '/parcours'
+      fullPath: '/admin/parcours'
+      preLoaderRoute: typeof AdminParcoursRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin_/login': {
+      id: '/admin_/login'
+      path: '/admin/login'
+      fullPath: '/admin/login'
+      preLoaderRoute: typeof AdminLoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/cloudinary-sign': {
+      id: '/api/cloudinary-sign'
+      path: '/api/cloudinary-sign'
+      fullPath: '/api/cloudinary-sign'
+      preLoaderRoute: typeof ApiCloudinarySignRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/contact': {
+      id: '/api/contact'
+      path: '/api/contact'
+      fullPath: '/api/contact'
+      preLoaderRoute: typeof ApiContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/reply': {
+      id: '/api/reply'
+      path: '/api/reply'
+      fullPath: '/api/reply'
+      preLoaderRoute: typeof ApiReplyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/': {
+      id: '/blog/'
+      path: '/'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof BlogRoute
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof BlogRoute
+    }
+    '/projets/': {
+      id: '/projets/'
+      path: '/'
+      fullPath: '/projets/'
+      preLoaderRoute: typeof ProjetsIndexRouteImport
+      parentRoute: typeof ProjetsRoute
+    }
+    '/projets/$slug': {
+      id: '/projets/$slug'
+      path: '/$slug'
+      fullPath: '/projets/$slug'
+      preLoaderRoute: typeof ProjetsSlugRouteImport
+      parentRoute: typeof ProjetsRoute
+    }
+    '/admin/blog/': {
+      id: '/admin/blog/'
+      path: '/blog'
+      fullPath: '/admin/blog/'
+      preLoaderRoute: typeof AdminBlogIndexRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/blog/$id': {
+      id: '/admin/blog/$id'
+      path: '/blog/$id'
+      fullPath: '/admin/blog/$id'
+      preLoaderRoute: typeof AdminBlogIdRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/blog/nouveau': {
+      id: '/admin/blog/nouveau'
+      path: '/blog/nouveau'
+      fullPath: '/admin/blog/nouveau'
+      preLoaderRoute: typeof AdminBlogNouveauRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/ia/': {
+      id: '/admin/ia/'
+      path: '/ia'
+      fullPath: '/admin/ia/'
+      preLoaderRoute: typeof AdminIaIndexRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/ia/assistant': {
+      id: '/admin/ia/assistant'
+      path: '/ia/assistant'
+      fullPath: '/admin/ia/assistant'
+      preLoaderRoute: typeof AdminIaAssistantRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/ia/skills': {
+      id: '/admin/ia/skills'
+      path: '/ia/skills'
+      fullPath: '/admin/ia/skills'
+      preLoaderRoute: typeof AdminIaSkillsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/projets/': {
+      id: '/admin/projets/'
+      path: '/projets'
+      fullPath: '/admin/projets/'
+      preLoaderRoute: typeof AdminProjetsIndexRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/projets/$id': {
+      id: '/admin/projets/$id'
+      path: '/projets/$id'
+      fullPath: '/admin/projets/$id'
+      preLoaderRoute: typeof AdminProjetsIdRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/projets/nouveau': {
+      id: '/admin/projets/nouveau'
+      path: '/projets/nouveau'
+      fullPath: '/admin/projets/nouveau'
+      preLoaderRoute: typeof AdminProjetsNouveauRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/api/admin/ai': {
+      id: '/api/admin/ai'
+      path: '/api/admin/ai'
+      fullPath: '/api/admin/ai'
+      preLoaderRoute: typeof ApiAdminAiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/admin/assistant': {
+      id: '/api/admin/assistant'
+      path: '/api/admin/assistant'
+      fullPath: '/api/admin/assistant'
+      preLoaderRoute: typeof ApiAdminAssistantRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/admin/audit': {
+      id: '/api/admin/audit'
+      path: '/api/admin/audit'
+      fullPath: '/api/admin/audit'
+      preLoaderRoute: typeof ApiAdminAuditRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/admin/secrets': {
+      id: '/api/admin/secrets'
+      path: '/api/admin/secrets'
+      fullPath: '/api/admin/secrets'
+      preLoaderRoute: typeof ApiAdminSecretsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/admin/skills': {
+      id: '/api/admin/skills'
+      path: '/api/admin/skills'
+      fullPath: '/api/admin/skills'
+      preLoaderRoute: typeof ApiAdminSkillsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/admin/telegram': {
+      id: '/api/admin/telegram'
+      path: '/api/admin/telegram'
+      fullPath: '/api/admin/telegram'
+      preLoaderRoute: typeof ApiAdminTelegramRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/contact': {
+      id: '/api/public/contact'
+      path: '/api/public/contact'
+      fullPath: '/api/public/contact'
+      preLoaderRoute: typeof ApiPublicContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/project-images/$': {
+      id: '/api/public/project-images/$'
+      path: '/api/public/project-images/$'
+      fullPath: '/api/public/project-images/$'
+      preLoaderRoute: typeof ApiPublicProjectImagesSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
+interface AdminRouteChildren {
+  AdminCertificationsRoute: typeof AdminCertificationsRoute
+  AdminCompteRoute: typeof AdminCompteRoute
+  AdminImmersionRoute: typeof AdminImmersionRoute
+  AdminJournalRoute: typeof AdminJournalRoute
+  AdminMediasRoute: typeof AdminMediasRoute
+  AdminMessagesRoute: typeof AdminMessagesRoute
+  AdminOrganisationsRoute: typeof AdminOrganisationsRoute
+  AdminParametresRoute: typeof AdminParametresRoute
+  AdminParcoursRoute: typeof AdminParcoursRoute
+  AdminIndexRoute: typeof AdminIndexRoute
+  AdminBlogIdRoute: typeof AdminBlogIdRoute
+  AdminBlogNouveauRoute: typeof AdminBlogNouveauRoute
+  AdminIaAssistantRoute: typeof AdminIaAssistantRoute
+  AdminIaSkillsRoute: typeof AdminIaSkillsRoute
+  AdminProjetsIdRoute: typeof AdminProjetsIdRoute
+  AdminProjetsNouveauRoute: typeof AdminProjetsNouveauRoute
+  AdminBlogIndexRoute: typeof AdminBlogIndexRoute
+  AdminIaIndexRoute: typeof AdminIaIndexRoute
+  AdminProjetsIndexRoute: typeof AdminProjetsIndexRoute
+}
+
+const AdminRouteChildren: AdminRouteChildren = {
+  AdminCertificationsRoute: AdminCertificationsRoute,
+  AdminCompteRoute: AdminCompteRoute,
+  AdminImmersionRoute: AdminImmersionRoute,
+  AdminJournalRoute: AdminJournalRoute,
+  AdminMediasRoute: AdminMediasRoute,
+  AdminMessagesRoute: AdminMessagesRoute,
+  AdminOrganisationsRoute: AdminOrganisationsRoute,
+  AdminParametresRoute: AdminParametresRoute,
+  AdminParcoursRoute: AdminParcoursRoute,
+  AdminIndexRoute: AdminIndexRoute,
+  AdminBlogIdRoute: AdminBlogIdRoute,
+  AdminBlogNouveauRoute: AdminBlogNouveauRoute,
+  AdminIaAssistantRoute: AdminIaAssistantRoute,
+  AdminIaSkillsRoute: AdminIaSkillsRoute,
+  AdminProjetsIdRoute: AdminProjetsIdRoute,
+  AdminProjetsNouveauRoute: AdminProjetsNouveauRoute,
+  AdminBlogIndexRoute: AdminBlogIndexRoute,
+  AdminIaIndexRoute: AdminIaIndexRoute,
+  AdminProjetsIndexRoute: AdminProjetsIndexRoute,
+}
+
+const AdminRouteWithChildren = AdminRoute._addFileChildren(AdminRouteChildren)
+
+interface BlogRouteChildren {
+  BlogSlugRoute: typeof BlogSlugRoute
+  BlogIndexRoute: typeof BlogIndexRoute
+}
+
+const BlogRouteChildren: BlogRouteChildren = {
+  BlogSlugRoute: BlogSlugRoute,
+  BlogIndexRoute: BlogIndexRoute,
+}
+
+const BlogRouteWithChildren = BlogRoute._addFileChildren(BlogRouteChildren)
+
+interface ProjetsRouteChildren {
+  ProjetsSlugRoute: typeof ProjetsSlugRoute
+  ProjetsIndexRoute: typeof ProjetsIndexRoute
+}
+
+const ProjetsRouteChildren: ProjetsRouteChildren = {
+  ProjetsSlugRoute: ProjetsSlugRoute,
+  ProjetsIndexRoute: ProjetsIndexRoute,
+}
+
+const ProjetsRouteWithChildren =
+  ProjetsRoute._addFileChildren(ProjetsRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AProposRoute: AProposRoute,
+  AdminRoute: AdminRouteWithChildren,
+  BlogRoute: BlogRouteWithChildren,
+  ContactRoute: ContactRoute,
+  ProjetsRoute: ProjetsRouteWithChildren,
+  ServicesRoute: ServicesRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
+  AdminLoginRoute: AdminLoginRoute,
+  ApiCloudinarySignRoute: ApiCloudinarySignRoute,
+  ApiContactRoute: ApiContactRoute,
+  ApiReplyRoute: ApiReplyRoute,
+  ApiAdminAiRoute: ApiAdminAiRoute,
+  ApiAdminAssistantRoute: ApiAdminAssistantRoute,
+  ApiAdminAuditRoute: ApiAdminAuditRoute,
+  ApiAdminSecretsRoute: ApiAdminSecretsRoute,
+  ApiAdminSkillsRoute: ApiAdminSkillsRoute,
+  ApiAdminTelegramRoute: ApiAdminTelegramRoute,
+  ApiPublicContactRoute: ApiPublicContactRoute,
+  ApiPublicProjectImagesSplatRoute: ApiPublicProjectImagesSplatRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

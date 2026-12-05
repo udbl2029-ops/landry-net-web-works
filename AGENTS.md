@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Public pages compose shared site components; keep admin features separate to preserve the imported administration workflows.
+- Public content is fetched through publishable server functions with Query cache primed in route loaders, ensuring SSR and fast repeat navigation.
+- External contact submissions use a public server route with validation; the endpoint only accepts messages and never returns stored private data.

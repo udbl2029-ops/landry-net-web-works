@@ -1,0 +1,69 @@
+{
+  "source": "github",
+  "repository": "https://github.com/landrykayoyo243/Landry-net.git",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "github",
+      "outcome": "migrate",
+      "status": "in_progress",
+      "next_action": "Import admin space intact, refactor public site into modular Landry Net website with fast non-blocking navigation"
+    },
+    {
+      "capability": "schema",
+      "source": "supabase_migration.sql + supabase_blog_migration.sql",
+      "outcome": "migrate",
+      "status": "in_progress",
+      "next_action": "Apply complete PostgreSQL schema with GRANTs and RLS in Lovable Cloud"
+    },
+    {
+      "capability": "records",
+      "source": "absent (user requested complete test data)",
+      "outcome": "migrate",
+      "status": "pending_existing_export",
+      "next_action": "Seed complete Landry Net website test data now; offer optional CSV/JSON export import after preview"
+    },
+    {
+      "capability": "auth_identities",
+      "source": "supabase auth + public.user_roles",
+      "outcome": "migrate",
+      "status": "in_progress",
+      "next_action": "Enable email auth in Lovable Cloud and preserve admin login flow"
+    },
+    {
+      "capability": "authorization",
+      "source": "public.has_role + RLS policies",
+      "outcome": "migrate",
+      "status": "in_progress",
+      "next_action": "Recreate has_role security definer function and RLS policies for all tables"
+    },
+    {
+      "capability": "uploaded_file_bytes",
+      "source": "public/ assets + project-images bucket",
+      "outcome": "migrate",
+      "status": "in_progress",
+      "next_action": "Copy repository public assets and create project-images storage bucket"
+    },
+    {
+      "capability": "external_providers",
+      "source": "Cloudinary, Telegram, Ahrefs analytics",
+      "outcome": "preserve",
+      "status": "pending_secrets",
+      "next_action": "Preserve Cloudinary/Telegram server routes; external secrets optional for preview"
+    },
+    {
+      "capability": "public_endpoints",
+      "source": "/api/contact, /api/public/project-images/*, /sitemap.xml",
+      "outcome": "migrate",
+      "status": "in_progress",
+      "next_action": "Ensure Worker-compatible handlers saving directly to Lovable Cloud"
+    },
+    {
+      "capability": "verification",
+      "source": "build, tests, browser verification",
+      "outcome": "verify",
+      "status": "pending",
+      "next_action": "Verify build, run tests, inspect live rendered pages and fast route transitions"
+    }
+  ]
+}
